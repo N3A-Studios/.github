@@ -1,0 +1,16 @@
+# Tests this repo: the checker's own tests, then the shared check on this repo's own specs.
+name: Self-test
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  kit:
+    uses: ./.github/workflows/check.yml
+    with:
+      test-command: python3 -m unittest discover -v ci/tests
+      tests: ci/tests/test_kit.py
+      strict: true
+      kit-ref: ${{ github.event.pull_request.head.sha || github.sha }}
