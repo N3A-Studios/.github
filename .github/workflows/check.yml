@@ -1,0 +1,71 @@
+# The shared check: run the project's tests, then compare them with its specs. How to use it: ci/README.md
+name: Project check
+on:
+  workflow_call:
+    inputs:
+      test-command:
+        description: Runs the project's tests
+        type: string
+        default: ""
+      dotnet:
+        description: .NET version to install, e.g. 8.0.x
+        type: string
+        default: ""
+      tests:
+        description: Files, folders or patterns with the tests test-command runs, separated by spaces
+        type: string
+        default: tests
+      game-tests:
+        description: The same for checks that need the game running
+        type: string
+        default: ""
+      strict:
+        description: Fail on an untested requirement or a problem in the specs
+        type: boolean
+        default: false
+      kit-ref:
+        description: Version of N3A-Studios/.github to use
+        type: string
+        default: main
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Tests and specs
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - if: inputs.dotnet != ''
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: ${{ inputs.dotnet }}
+      - name: Tests
+        if: inputs.test-command != ''
+        env:
+          TEST_COMMAND: ${{ inputs.test-command }}
+        run: bash -euo pipefail -c "$TEST_COMMAND"
+      - name: Get the spec checker
+        if: ${{ !cancelled() }}
+        uses: actions/checkout@v7
+        with:
+          repository: N3A-Studios/.github
+          ref: ${{ inputs.kit-ref }}
+          path: .n3a-kit
+          persist-credentials: false
+      - name: Specs
+        if: ${{ !cancelled() }}
+        env:
+          TESTS: ${{ inputs.tests }}
+          GAME_TESTS: ${{ inputs.game-tests }}
+          STRICT: ${{ inputs.strict }}
+        run: |
+          set -f   # the checker expands the patterns itself
+          args=(--tests $TESTS --github --summary "$GITHUB_STEP_SUMMARY")
+          if [ -n "$GAME_TESTS" ]; then args+=(--game-tests $GAME_TESTS); fi
+          if [ "$STRICT" = true ]; then args+=(--strict); fi
+          python3 .n3a-kit/ci/spec_coverage.py "${args[@]}"
