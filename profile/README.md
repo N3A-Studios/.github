@@ -1,4 +1,4 @@
-<a href="https://n3astudios.com/"><img src="banner.jpg" alt="N3A Studios: video games by three people who are not AAA. A battery pack labeled Not AAA, 3 included."></a>
+<a href="https://n3astudios.com/"><img src="banner.jpg" alt="N3A Studios: a glowing, freshly poured 3 between a steel N and a steel A."></a>
 
 N3A is short for Not AAA. The 3 is how many of us there are.
 
