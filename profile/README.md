@@ -8,11 +8,11 @@ You're a bush. The deer want to eat you. You've had enough.
 
 <a href="https://playnobucksgiven.com/"><img src="stampede.webp" width="720" alt="A wall of angry red deer charging one small bush, with KABONK! and damage numbers everywhere"></a>
 
+It's a survival stampede in eight places, from a quiet meadow to the Moon (wrong bus). Every place has its own boss, and all of them have a problem with you.
+
 Our first game, made in Godot with C#. Coming to Steam and Android in 2027.
 
 [Meet the bush](https://playnobucksgiven.com/) | [Watch the trailer](https://youtu.be/G_-CSg85kTo) | [Press kit](https://playnobucksgiven.com/press/)
-
-It's a survival stampede in eight places, from a quiet meadow to the Moon (wrong bus). Every place has its own boss, and all of them have a problem with you.
 
 ## Where things are
 
