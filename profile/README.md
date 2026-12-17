@@ -12,6 +12,19 @@ Our first game, made in Godot with C#. Coming to Steam and Android in 2027.
 
 [Meet the bush](https://playnobucksgiven.com/) | [Watch the trailer](https://youtu.be/G_-CSg85kTo) | [Press kit](https://playnobucksgiven.com/press/)
 
+It's a survival stampede in eight places, from a quiet meadow to the Moon (wrong bus). Every place has its own boss, and all of them have a problem with you.
+
+## Where things are
+
+| | |
+|---|---|
+| [playnobucksgiven.com](https://playnobucksgiven.com/) | The game's website, with the trailer and the press kit |
+| [n3agaming.com](https://n3agaming.com/) | The studio's website |
+| [nobucksgiven](https://github.com/N3A-Studios/nobucksgiven) | The code of the game's website. Something wrong on it? Open an issue there. |
+| [.github](https://github.com/N3A-Studios/.github) | This page, and the little checker that keeps our specs and tests honest |
+
+The game's own code is private. The bush asked us to.
+
 ## Back of the pack
 
 | | |
