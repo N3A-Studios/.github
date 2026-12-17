@@ -1,4 +1,4 @@
-<a href="https://n3agaming.com/"><img src="banner.jpg" alt="N3A Studios: video games by three people who are not AAA. A battery pack labeled Not AAA, 3 included."></a>
+<a href="https://n3astudios.com/"><img src="banner.jpg" alt="N3A Studios: video games by three people who are not AAA. A battery pack labeled Not AAA, 3 included."></a>
 
 N3A is short for Not AAA. The 3 is how many of us there are.
 
@@ -19,7 +19,7 @@ Our first game, made in Godot with C#. Coming to Steam and Android in 2027.
 | | |
 |---|---|
 | [playnobucksgiven.com](https://playnobucksgiven.com/) | The game's website, with the trailer and the press kit |
-| [n3agaming.com](https://n3agaming.com/) | The studio's website |
+| [n3astudios.com](https://n3astudios.com/) | The studio's website |
 | [nobucksgiven](https://github.com/N3A-Studios/nobucksgiven) | The code of the game's website. Something wrong on it? Open an issue there. |
 | [.github](https://github.com/N3A-Studios/.github) | This page, and the little checker that keeps our specs and tests honest |
 
