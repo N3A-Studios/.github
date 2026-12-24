@@ -12,7 +12,7 @@ It's a survival stampede in eight places, from a quiet meadow to the Moon (wrong
 
 Our first game, made in Godot with C#. Coming to Steam and Android in 2027.
 
-[Meet the bush](https://playnobucksgiven.com/) | [Watch the trailer](https://youtu.be/G_-CSg85kTo) | [Press kit](https://playnobucksgiven.com/press/)
+[Meet the bush](https://playnobucksgiven.com/) | [Watch the trailer](https://youtu.be/8SpmzSLg8mc) | [Press kit](https://playnobucksgiven.com/press/)
 
 ## Where things are
 
