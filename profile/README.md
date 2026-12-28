@@ -1,4 +1,4 @@
-<a href="https://n3astudios.com/"><img src="banner.jpg" alt="N3A Studios: a glowing, freshly poured 3 between a steel N and a steel A."></a>
+<a href="https://n3astudios.com/"><img src="banner.jpg" alt="N3A Studios: a cracked, molten 3 between a steel N and a steel A."></a>
 
 N3A is short for Not AAA. The 3 is how many of us there are.
 
@@ -52,6 +52,18 @@ It runs in your browser. A Windows version is on the workbench.
 
 [Start the engine](https://rust-and-rivets.com/)
 
+## County Line
+
+Shape an American valley by hand. Then sit back and look at it.
+
+<a href="https://countyline.n3astudios.com/"><img src="countyline.jpg" width="720" alt="County Line: a valley between 1955 and 1975"></a>
+
+A calm building game, set between 1955 and 1975. No budget to balance and no traffic to fix. Porch lights come on at dusk, and nobody charges at anything.
+
+In the making. No date yet.
+
+[Take the back road](https://countyline.n3astudios.com/)
+
 ## NOTM
 
 Short for Not On The Map. There's a reason nobody put it there.
@@ -71,6 +83,7 @@ Early. So far there's an island, and it's very quiet.
 | [sinforged.n3astudios.com](https://sinforged.n3astudios.com/) | Sinforged |
 | [noairbags.n3astudios.com](https://noairbags.n3astudios.com/) | No Airbags, and [its mods](https://mods.n3astudios.com/) |
 | [rust-and-rivets.com](https://rust-and-rivets.com/) | Rust & Rivets, playable right there |
+| [countyline.n3astudios.com](https://countyline.n3astudios.com/) | County Line, with a valley you can push around |
 | [nobucksgiven](https://github.com/N3A-Studios/nobucksgiven) | The code of No Bucks Given's website. Something wrong on it? Open an issue there. |
 | [.github](https://github.com/N3A-Studios/.github) | This page, and the little checker that keeps our specs and tests honest |
 
@@ -83,6 +96,6 @@ They're made in Godot, and Rust & Rivets started out in the browser. The games' 
 | Size | Not AAA |
 | Contents | 3 people |
 | Charge | Questionable |
-| Powers | A bush, a forge, a lawn chair on Mars, a boiler, an island |
+| Powers | A bush, a forge, a lawn chair on Mars, a boiler, a porch light, an island |
 
 Do not leave in direct sunlight. Keep away from deer.
